@@ -1,0 +1,1 @@
+Now more than ever it is important to learn from the past to know how to handle the future. 
