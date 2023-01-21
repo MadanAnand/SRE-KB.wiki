@@ -1,4 +1,4 @@
-** Welcome to the SRE-KB(Knowledge Base) wiki! **
+\*\* Welcome to the SRE-KB(Knowledge Base) wiki! \*\*
 
 This is a public wiki which serves as a reference of all things SRE (origins, current adaptions, use-cases, technology,  stories etc).
 
@@ -8,3 +8,5 @@ This is a public wiki which serves as a reference of all things SRE (origins, cu
 * Use-cases
 * Technology
 * Stories
+
+\
